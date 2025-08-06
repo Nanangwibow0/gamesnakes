@@ -1,0 +1,54 @@
+body {
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background: #111;
+  border-bottom: 2px solid #333;
+}
+
+#logo {
+  width: 40px;
+  margin-right: 10px;
+}
+
+#title {
+  font-size: 24px;
+  color: #00ff99;
+  margin: 0 10px;
+}
+
+#connect {
+  margin-left: auto;
+  padding: 8px 16px;
+}
+
+canvas {
+  background: #111;
+  display: block;
+  margin: 20px auto;
+}
+
+#score {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+#controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+}
